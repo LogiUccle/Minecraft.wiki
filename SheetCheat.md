@@ -1,4 +1,4 @@
-**Cheat Sheet Minecraft pour LogiScool Uccle**
+**Cheat Sheet Minecraft pour LogiScool**
 
 **Introduction :**
 
