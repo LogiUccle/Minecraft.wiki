@@ -16,7 +16,7 @@ Avant le début du stage, plusieurs étapes sont à suivre :
   - *Plusieurs Groupes :* Pour éviter les conflits, il est conseillé de ne pas établir de base au spawn. Installez les groupes à environ 5000 blocs de distance les uns des autres.
 
 - **Premier Jour :**
-  - *Connexions :* Au début du stage, assurez-vous que tous les élèves sont connectés. Résolvez rapidement les problèmes de mot de passe et les restrictions parentales. Lors de la connection,** directement tester une connections au serveur**, les restrictions paretnales peuvent empêcher la connections au serveur multijoueur.
+  - *Connexions :* Au début du stage, assurez-vous que tous les élèves sont connectés. Résolvez rapidement les problèmes de mot de passe et les restrictions parentales. Lors de la connection, **directement tester une connections au serveur**, les restrictions paretnales peuvent empêcher la connections au serveur multijoueur.
 
 - **Trucs et Astuces :**
   - *Problèmes d'Accès au Serveur :* Vérifiez d'abord le statut du serveur MineStrator. Si le serveur n'est pas en panne, l'anti-DDOS est peut-être activé. Attendez quelques instants que cela se résolve.
