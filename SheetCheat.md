@@ -48,9 +48,9 @@ Avant le début du stage, plusieurs étapes sont à suivre :
   - */kick [pseudo] [raison] :* Éjecte un joueur du serveur avec une raison spécifiée.
   - */clear [pseudo] :* Efface l'inventaire d'un joueur spécifié.
 
-**Pour Cibler Plusieurs Joueurs :**
-- *@p :* Cible le joueur le plus proche.
-- *@a :* Cible tous les joueurs.
-- *@r :* Cible un joueur aléatoire.
-- *@e :* Cible toutes les entités (joueurs, monstres, animaux, objets, etc.).
-- *@s :* Cible l'entité exécutant la commande.
+- **Pour Cibler Plusieurs Joueurs :**
+  - *@p :* Cible le joueur le plus proche.
+  - *@a :* Cible tous les joueurs.
+  - *@r :* Cible un joueur aléatoire.
+  - *@e :* Cible toutes les entités (joueurs, monstres, animaux, objets, etc.).
+  - *@s :* Cible l'entité exécutant la commande.
